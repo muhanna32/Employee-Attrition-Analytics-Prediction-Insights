@@ -1,0 +1,147 @@
+{
+  "name": "HR Attrition Analytics",
+  "dataColors": [
+    "#4C72B0",
+    "#C0392B",
+    "#8C8C8C",
+    "#55A868",
+    "#CCB974",
+    "#64B5CD",
+    "#8172B2",
+    "#DD8452",
+    "#937860",
+    "#DA8BC3"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#2B2B2B",
+  "foregroundNeutralSecondary": "#595959",
+  "foregroundNeutralTertiary": "#8C8C8C",
+  "backgroundLight": "#F5F5F5",
+  "backgroundNeutral": "#E6E6E6",
+  "tableAccent": "#4C72B0",
+
+  "good": "#27AE60",
+  "bad": "#C0392B",
+  "neutral": "#8C8C8C",
+  "maximum": "#C0392B",
+  "center": "#CCB974",
+  "minimum": "#4C72B0",
+  "null": "#D9D9D9",
+
+  "textClasses": {
+    "callout": {
+      "fontSize": 32,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#2B2B2B"
+    },
+    "title": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#2B2B2B"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#2B2B2B"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#2B2B2B"
+    }
+  },
+
+  "visualStyles": {
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "properties": {
+              "color": { "solid": { "color": "#2B2B2B" } },
+              "fontSize": 28,
+              "fontFamily": "Segoe UI Semibold"
+            }
+          }
+        ],
+        "categoryLabels": [
+          {
+            "properties": {
+              "color": { "solid": { "color": "#595959" } },
+              "fontSize": 11
+            }
+          }
+        ]
+      }
+    },
+    "multiRowCard": {
+      "*": {
+        "dataLabels": [
+          {
+            "properties": {
+              "color": { "solid": { "color": "#2B2B2B" } },
+              "fontSize": 24
+            }
+          }
+        ]
+      }
+    },
+    "columnChart": {
+      "*": {
+        "dataPoint": [{ "properties": { "defaultColor": { "solid": { "color": "#4C72B0" } } } }],
+        "labels": [{ "properties": { "show": true, "color": { "solid": { "color": "#2B2B2B" } } } }]
+      }
+    },
+    "barChart": {
+      "*": {
+        "dataPoint": [{ "properties": { "defaultColor": { "solid": { "color": "#4C72B0" } } } }],
+        "labels": [{ "properties": { "show": true, "color": { "solid": { "color": "#2B2B2B" } } } }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [{ "properties": { "gridVertical": false } }],
+        "columnHeaders": [
+          {
+            "properties": {
+              "fontColor": { "solid": { "color": "#FFFFFF" } },
+              "backColor": { "solid": { "color": "#4C72B0" } },
+              "fontFamily": "Segoe UI Semibold"
+            }
+          }
+        ],
+        "values": [
+          {
+            "properties": {
+              "fontColor": { "solid": { "color": "#2B2B2B" } },
+              "backColor": { "solid": { "color": "#FFFFFF" } },
+              "alternateBackColor": { "solid": { "color": "#F5F5F5" } }
+            }
+          }
+        ]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "columnHeaders": [
+          {
+            "properties": {
+              "fontColor": { "solid": { "color": "#FFFFFF" } },
+              "backColor": { "solid": { "color": "#4C72B0" } }
+            }
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [
+          {
+            "properties": {
+              "fontColor": { "solid": { "color": "#2B2B2B" } }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
