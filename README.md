@@ -107,5 +107,5 @@ Full detail with targets in `reports/executive_summary.md`. Summary:
 
 ## Contact
 Muhanna Almutairi
-- Email: muhana084@gmail.com
+- Email: muhanaalmutairi32@gmail.com
 - LinkedIn: [linkedin.com/in/muhanna-almutairi-634b31324](https://www.linkedin.com/in/muhanna-almutairi-634b31324/)
