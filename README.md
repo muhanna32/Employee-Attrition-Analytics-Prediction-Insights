@@ -105,13 +105,5 @@ Full detail with targets in `reports/executive_summary.md`. Summary:
 - Model calibration is imperfect in the mid-range; scores are a relative risk ranking, not a literal
   probability. Full caveats in the Model Card (`reports/executive_summary.md`).
 
-## How to Run
-```bash
-pip install -r requirements.txt
-jupyter notebook notebooks/01_eda.ipynb
-```
-SQL layer: `sqlcmd -S localhost\SQLEXPRESS -E -C -i sql/schema_and_load.sql` (update the CSV path in
-the script first), then `sql/analysis_queries.sql`. Power BI: open `powerbi/HR_Attrition_Dashboard.pbix`.
-
 ## Contact
 muhana084@gmail.com
