@@ -20,14 +20,14 @@ to an interactive Power BI dashboard.
 - Delivered a 3-page Power BI dashboard with employee-level risk scoring (`powerbi/HR_Attrition_Dashboard.pbix`).
 
 ## Status
-All phases complete:
-- [x] Repo scaffold + environment
-- [x] EDA (`notebooks/01_eda.ipynb`) — profiling + 8 analytical questions + statistical tests
-- [x] SQL Server layer (`sql/schema_and_load.sql`, `sql/analysis_queries.sql`)
-- [x] Feature engineering & preprocessing pipeline (`notebooks/02_preprocessing_features.ipynb`, `src/`)
-- [x] Model development & evaluation (`notebooks/03_modeling_evaluation.ipynb`, `models/best_model.pkl`)
-- [x] Power BI dashboard (`powerbi/HR_Attrition_Dashboard.pbix`)
-- [x] Executive summary & business recommendations (`reports/executive_summary.md`)
+Complete — all phases below are finished and linked to their outputs.
+- Repo scaffold + environment
+- EDA (`notebooks/01_eda.ipynb`) — profiling + 8 analytical questions + statistical tests
+- SQL Server layer (`sql/schema_and_load.sql`, `sql/analysis_queries.sql`)
+- Feature engineering & preprocessing pipeline (`notebooks/02_preprocessing_features.ipynb`, `src/`)
+- Model development & evaluation (`notebooks/03_modeling_evaluation.ipynb`, `models/best_model.pkl`)
+- Power BI dashboard (`powerbi/HR_Attrition_Dashboard.pbix`)
+- Executive summary & business recommendations (`reports/executive_summary.md`)
 
 ## Tech Stack
 Python (Pandas, NumPy, Scikit-Learn, XGBoost, imbalanced-learn, SHAP, Matplotlib, Seaborn, SciPy) ·
@@ -106,4 +106,6 @@ Full detail with targets in `reports/executive_summary.md`. Summary:
   probability. Full caveats in the Model Card (`reports/executive_summary.md`).
 
 ## Contact
-muhana084@gmail.com
+Muhanna Almutairi
+- Email: muhana084@gmail.com
+- LinkedIn: [linkedin.com/in/muhanna-almutairi-634b31324](https://www.linkedin.com/in/muhanna-almutairi-634b31324/)
